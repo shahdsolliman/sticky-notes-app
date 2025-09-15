@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Project</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="CSS/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+  
+  <!-- Title -->
+  <div class="quote-title mt-5">
+    <h2>Motivational Quotes</h2>
+    <p>Add a new quote and watch it appear as a sticky note!</p>
+  </div>
+
+   <!-- Buttons -->
+  <div class="buttons m-3">
+    <button id="addBtn">Add Quote</button>
+    <button id="randomBtn">Random Quote</button>
+    <button id="clearBtn">Clear Board</button>
+  </div>
+
+  <!-- Board (المكان اللي هنحط فيه النوتات) -->
+  <div id="board" class="board mb-5">
+    <!-- Sticky notes will appear here -->
+  </div>
+
+ 
+
+    <!-- Overlay -->
+  <div id="overlay"></div>
+  
+  <!-- Input area -->
+<div id="addCard" class="add-card">
+  <textarea id="cardQuoteText"  placeholder="Write your quote here..."></textarea>
+
+  <div class="color-choices">
+  <button class="color-btn" data-color="#FFD700" style="background: linear-gradient(135deg, #FFD700, #FFC700);"></button> <!-- Yellow -->
+  <button class="color-btn" data-color="#FFB347" style="background: linear-gradient(135deg, #FFB347, #FF9A3C);"></button> <!-- Orange -->
+  <button class="color-btn" data-color="#A8E6CF" style="background: linear-gradient(135deg, #A8E6CF, #79D2B6);"></button> <!-- Green -->
+  <button class="color-btn" data-color="#FFB6B9" style="background: linear-gradient(135deg, #FFB6B9, #FF8C94);"></button> <!-- Pink -->
+  <button class="color-btn" data-color="#FF6FCF" style="background: linear-gradient(135deg, #FF6FCF, #FF3FAF);"></button> <!-- Fuchsia -->
+</div>
+
+
+  <div class="card-buttons">
+    <button id="cardSaveBtn">Save</button>
+    <button id="cardCancelBtn">Cancel</button>
+  </div>
+</div>
+
+<footer class="footer">
+  Made with <span class="heart">💕</span> by <strong>Shahd Soliman</strong>
+</footer>
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="JS/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="JS/main.js"></script>
+</body>
+</html>
